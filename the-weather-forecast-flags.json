@@ -1,0 +1,9 @@
+{
+  "forecastRadar": false,
+  "hurricaneTab": true,
+  "stormRiskCard": true,
+  "newsTab": true,
+  "activitiesTab": true,
+  "adsEnabled": true,
+  "accessCodes": ["COOPER-PRO", "FRIENDS2026"]
+}
